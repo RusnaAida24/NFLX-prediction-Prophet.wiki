@@ -1,4 +1,4 @@
-## **Forecast evaluation with Google Sheets**
+## **Model performance evaluation with Google Sheets**
 
 1) Open Google Sheets, edit the file name-"NFLX-Evaluation"
 2) Enter this formula on cell A1--> =GOOGLEFINANCE("NFLX,"price",DATE(2022,6,10),DATE(2023,6,10)), press enter
