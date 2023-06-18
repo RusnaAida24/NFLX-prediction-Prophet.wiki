@@ -15,3 +15,4 @@ The picture should be appeared as below.
 
 ![NFLX-Evaluation](https://github.com/RusnaAida24/NFLX-prediction-Prophet/assets/92347993/efffd0a5-f523-4370-91ce-e40244896361)
 
+Based on the chart, actual value(blue line) is higher than forecasted value(red line) means Netflix stock price is going down. It is a good selling opportunity and bad buying opportunity.
